@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAUF BOT — BR Rank Glory</title>
+<meta name="description" content="RAUF BOT - Free Fire BR Rank Glory bot. 10 countries, glory tracking, Termux friendly.">
+<style>
+  :root{
+    --bg:#070b12; --panel:#0e1624; --line:#1c2c45; --txt:#e8f1ff; --muted:#7f97b8;
+    --green:#2ee6a8; --cyan:#38d5ff; --gold:#ffc857; --violet:#a78bfa;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(1100px 600px at 50% -10%,#12233d 0%,var(--bg) 55%);
+       color:var(--txt);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  .wrap{max-width:960px;margin:0 auto;padding:28px 16px 70px}
+  header{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .logo{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-weight:900;font-size:20px;
+        background:linear-gradient(135deg,var(--green),var(--cyan));color:#04121a}
+  h1{margin:0;font-size:24px;letter-spacing:.5px}
+  .sub{color:var(--muted);font-size:12px;margin-top:4px}
+  .hero{margin-top:34px;text-align:center}
+  .hero h2{font-size:30px;margin:0 0 10px;line-height:1.25}
+  .hero h2 span{background:linear-gradient(90deg,var(--green),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p{color:var(--muted);margin:0 auto;max-width:620px;font-size:14px;line-height:1.7}
+  .cta{display:inline-flex;gap:10px;margin-top:22px;flex-wrap:wrap;justify-content:center}
+  a.btn{display:inline-block;padding:12px 20px;border-radius:12px;text-decoration:none;font-weight:800;font-size:14px}
+  a.primary{background:linear-gradient(135deg,var(--green),var(--cyan));color:#03131a}
+  a.ghost{border:1px solid var(--line);color:var(--txt)}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:38px}
+  @media(max-width:760px){.grid{grid-template-columns:1fr}}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+  .card .k{color:var(--cyan);font-weight:800;font-size:13px}
+  .card .v{color:var(--muted);font-size:12.5px;line-height:1.65;margin-top:6px}
+  .chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:30px}
+  .chip{border:1px solid var(--line);background:#0a1320;border-radius:999px;padding:7px 12px;font-size:12px;color:var(--muted)}
+  .chip b{color:var(--green)}
+  footer{margin-top:46px;text-align:center;color:#546b89;font-size:11.5px;line-height:1.8}
+  .note{margin-top:16px;font-size:11px;color:#546b89}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">R</div>
+    <div>
+      <h1>RAUF BOT</h1>
+      <div class="sub">RAUF DEVELOPER · @rauf02 · TG @buildwithrauf</div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h2>Free Fire <span>BR Rank Glory</span> Bot</h2>
+    <p>10 countries support, on-demand account creation, auto bio/banner/homer, guild join aur per-country glory tracking. Termux friendly.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://t.me/buildwithrauf" target="_blank" rel="noopener">Telegram pe contact karo</a>
+      <a class="btn ghost" href="https://t.me/rauf02" target="_blank" rel="noopener">Owner @rauf02</a>
+    </div>
+    <div class="chips">
+      <span class="chip"><b>IND</b> India</span>
+      <span class="chip"><b>BD</b> Bangladesh</span>
+      <span class="chip"><b>PK</b> Pakistan</span>
+      <span class="chip"><b>ME</b> Middle East</span>
+      <span class="chip"><b>ID</b> Indonesia</span>
+      <span class="chip"><b>TH</b> Thailand</span>
+      <span class="chip"><b>VN</b> Vietnam</span>
+      <span class="chip"><b>SG</b> Singapore</span>
+      <span class="chip"><b>US</b> United States</span>
+      <span class="chip"><b>GB</b> United Kingdom</span>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div class="card"><div class="k">10 COUNTRIES</div><div class="v">India, Bangladesh, Pakistan, Middle East, Indonesia, Thailand, Vietnam, Singapore, US, UK.</div></div>
+    <div class="card"><div class="k">FRESH ACCOUNTS</div><div class="v">Country select karo aur bot usi run ke liye naye accounts banata hai. Koi purana account pool nahi.</div></div>
+    <div class="card"><div class="k">RAUFZEN NAMING</div><div class="v">Accounts <b>RAUFZEN_</b> prefix se bante hain, fixed bio ke saath.</div></div>
+    <div class="card"><div class="k">GUILD JOIN</div><div class="v">Guild ID do aur bots join request bhejte hain. Approval-based guilds mein leader accept karta hai.</div></div>
+    <div class="card"><div class="k">GLORY 5–10,000</div><div class="v">Per vote/match glory, koi 1,500/1,000 cap nahi. Per-country aur per-user tracking.</div></div>
+    <div class="card"><div class="k">WAR MODE</div><div class="v">War time window set karo. Bots sirf usi time chalte hain aur glory na mile to auto-stop.</div></div>
+  </section>
+
+  <section style="margin-top:38px">
+    <h2 style="text-align:center;font-size:20px;margin:0 0 6px">Get the Bot</h2>
+    <p style="text-align:center;color:var(--muted);font-size:13px;margin:0 0 18px">Telegram pe DM karo, setup guide aur price mil jayega.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="k">BASIC</div>
+        <div class="v">1 squad (4 bots), 4 country ke liye account creation, bio/banner/homer setup.</div>
+        <a class="btn ghost" style="margin-top:12px;display:inline-block" href="https://t.me/buildwithrauf" target="_blank" rel="noopener">DM for price</a>
+      </div>
+      <div class="card" style="border-color:var(--green)">
+        <div class="k" style="color:var(--green)">PRO</div>
+        <div class="v">2 squads (8 bots), 10 countries, glory tracking, war mode scheduling.</div>
+        <a class="btn primary" style="margin-top:12px;display:inline-block" href="https://t.me/buildwithrauf" target="_blank" rel="noopener">DM for price</a>
+      </div>
+      <div class="card">
+        <div class="k" style="color:var(--violet)">GUILD</div>
+        <div class="v">Guild setup, multiple squads, custom configuration aur priority support.</div>
+        <a class="btn ghost" style="margin-top:12px;display:inline-block" href="https://t.me/buildwithrauf" target="_blank" rel="noopener">DM for price</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    RAUF BOT · RAUF BR RANK GLORY · OB55<br>
+    Telegram: <a href="https://t.me/buildwithrauf" style="color:#38d5ff">t.me/buildwithrauf</a> · Owner: @rauf02<br>
+    <div class="note">Dashboard bot ke saath local chalta hai: http://127.0.0.1:20000</div>
+  </footer>
+</div>
+</body>
+</html>

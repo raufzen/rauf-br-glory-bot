@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+# runtime / private state (never commit)
+accounts.json
+glory.json
+devices.json
+token_cache.json
+clan_state.json
+clan_history.json
+teams/
+.env
